@@ -426,6 +426,7 @@
 | [0283-move-zeroes](https://github.com/aksh0977/leetcode/tree/master/0283-move-zeroes) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/aksh0977/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aksh0977/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aksh0977/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
 | ------- |
@@ -540,6 +541,7 @@
 | ------- |
 | [0079-word-search](https://github.com/aksh0977/leetcode/tree/master/0079-word-search) |
 | [0678-valid-parenthesis-string](https://github.com/aksh0977/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aksh0977/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/aksh0977/leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Simulation
 |  |
