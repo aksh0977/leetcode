@@ -317,6 +317,7 @@
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/aksh0977/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1631-path-with-minimum-effort](https://github.com/aksh0977/leetcode/tree/master/1631-path-with-minimum-effort) |
 | [1765-map-of-highest-peak](https://github.com/aksh0977/leetcode/tree/master/1765-map-of-highest-peak) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aksh0977/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aksh0977/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aksh0977/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/aksh0977/leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -363,6 +364,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/aksh0977/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/aksh0977/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1386-cinema-seat-allocation](https://github.com/aksh0977/leetcode/tree/master/1386-cinema-seat-allocation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aksh0977/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aksh0977/leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/aksh0977/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Stack
@@ -542,6 +544,7 @@
 | ------- |
 | [0079-word-search](https://github.com/aksh0977/leetcode/tree/master/0079-word-search) |
 | [0678-valid-parenthesis-string](https://github.com/aksh0977/leetcode/tree/master/0678-valid-parenthesis-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aksh0977/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aksh0977/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/aksh0977/leetcode/tree/master/3894-traffic-signal-color) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/aksh0977/leetcode/tree/master/3955-valid-binary-strings-with-cost-limit) |
@@ -560,6 +563,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/aksh0977/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/aksh0977/leetcode/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aksh0977/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
