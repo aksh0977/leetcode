@@ -297,6 +297,7 @@
 | [0039-combination-sum](https://github.com/aksh0977/leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/aksh0977/leetcode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/aksh0977/leetcode/tree/master/0046-permutations) |
+| [0063-unique-paths-ii](https://github.com/aksh0977/leetcode/tree/master/0063-unique-paths-ii) |
 | [0078-subsets](https://github.com/aksh0977/leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/aksh0977/leetcode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/aksh0977/leetcode/tree/master/0088-merge-sorted-array) |
@@ -330,6 +331,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/aksh0977/leetcode/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/aksh0977/leetcode/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/aksh0977/leetcode/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/aksh0977/leetcode/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/aksh0977/leetcode/tree/master/0198-house-robber) |
@@ -388,6 +390,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/aksh0977/leetcode/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/aksh0977/leetcode/tree/master/0079-word-search) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/aksh0977/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/aksh0977/leetcode/tree/master/1631-path-with-minimum-effort) |
