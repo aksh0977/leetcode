@@ -283,6 +283,7 @@
 | [0210-course-schedule-ii](https://github.com/aksh0977/leetcode/tree/master/0210-course-schedule-ii) |
 | [0743-network-delay-time](https://github.com/aksh0977/leetcode/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aksh0977/leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1791-find-center-of-star-graph](https://github.com/aksh0977/leetcode/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
