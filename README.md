@@ -399,6 +399,7 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/aksh0977/leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/aksh0977/leetcode/tree/master/0278-first-bad-version) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/aksh0977/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1631-path-with-minimum-effort](https://github.com/aksh0977/leetcode/tree/master/1631-path-with-minimum-effort) |
 ## Union-Find
@@ -598,4 +599,8 @@
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/aksh0977/leetcode/tree/master/0678-valid-parenthesis-string) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aksh0977/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
